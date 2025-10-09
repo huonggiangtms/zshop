@@ -33,6 +33,12 @@ end
 
 group :development do
   gem "web-console"
+
+  # Deploy tool
+  gem 'capistrano', require: false
+  gem 'capistrano-rails', require: false
+  gem 'capistrano-rbenv', require: false
+  gem 'capistrano-bundler', require: false
 end
 
 group :test do
