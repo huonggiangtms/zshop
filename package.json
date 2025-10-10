@@ -5,6 +5,9 @@
   "repository": "git@github.com:huonggiangtms/zshop.git",
   "author": "tms-giangnguyen <nguyenthihuonggiangqb3174@gmail.com>",
   "license": "MIT",
+  "scripts": {
+    "build": "vite build"
+  },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.4",
     "@tailwindcss/vite": "^4.1.4",

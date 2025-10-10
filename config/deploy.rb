@@ -25,7 +25,8 @@ append :linked_files, "config/database.yml", "config/credentials/production.key"
 
 # Các thư mục cần liên kết (ví dụ: user uploads, logs)
 append :linked_dirs, "log", "tmp/pids", "tmp/cache", "tmp/sockets", "tmp/webpacker", "public/system", "vendor", "storage"
-
+append :linked_dirs, "public/vite"
+append :assets_manifests, "public/vite/.vite/manifest*.*"
 # Tắt TTY (đôi khi cần thiết cho các môi trường CI)
 set :pty, false
 
@@ -54,7 +55,7 @@ namespace :yarn do
 end
 
 # Chạy lệnh yarn install trước khi biên dịch tài sản
-before "deploy:assets:precompile", "yarn:install"
+# before "deploy:assets:precompile", "yarn:install"
 
 # --- Kết thúc cấu hình Node.js/Yarn ---
 
