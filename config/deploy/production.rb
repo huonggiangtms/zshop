@@ -66,14 +66,14 @@
 # Môi trường Rails (quan trọng)
 set :stage, :production
 set :rails_env, :production
-set :rbenv_root, "/var/lib/rbenv"
+# set :rbenv_root, "/var/lib/rbenv"
 
 # Server của bạn
 server "136.115.203.146", user: "giang.nguyen1", roles: %w[app web db], primary: true
 
 # Thiết lập SSH Key (thừa nhận đã được đặt trong deploy.rb, nhưng đặt lại ở đây để đảm bảo)
 set :ssh_options, fetch(:ssh_options, {}).merge({
-  keys: [ "/Users/admin/.ssh/id_ed25519_ec_cap" ]
+  keys: [ "~/.ssh/id_ed25519_ec_cap" ]
 })
 
 # Đăng nhập bằng Public Key
