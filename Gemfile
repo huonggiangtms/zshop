@@ -35,7 +35,7 @@ group :development do
   gem "web-console"
 
   # Deploy tool
-  gem "capistrano", "3.7"
+  gem "capistrano", "3.19.2"
   gem "capistrano-rails", "1.6"
   gem "capistrano-rbenv", "~> 2.1"
 end
