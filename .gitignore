@@ -47,3 +47,5 @@ node_modules
 /config/credentials/development.key
 
 /config/credentials/developmentAB.key
+
+.ruby-version
