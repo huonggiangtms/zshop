@@ -35,10 +35,9 @@ group :development do
   gem "web-console"
 
   # Deploy tool
-  gem 'capistrano', require: false
-  gem 'capistrano-rails', require: false
-  gem 'capistrano-rbenv', require: false
-  gem 'capistrano-bundler', require: false
+  gem "capistrano", "3.7"
+  gem "capistrano-rails", "1.6"
+  gem "capistrano-rbenv", "~> 2.1"
 end
 
 group :test do
